@@ -1,0 +1,31 @@
+# Python virtual environments
+indicf5-env/
+translation-env/
+
+# Models & large binaries
+models/
+*.bin
+*.ggml
+*.onnx
+
+# Android build outputs
+app/build/
+app/.cxx/
+build/
+.gradle/
+local.properties
+
+# IDE
+.idea/
+
+# Temp / test artifacts
+temp_whisper/
+testing_phase/__pycache__/
+testing_phase/*.wav
+testing_phase/*.mp3
+__pycache__/
+*.pyc
+
+# Audio files (test recordings)
+*.wav
+*.mp3
